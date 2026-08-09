@@ -1,1 +1,7 @@
-* @sonali-suryawansh
+# Core functionality - changes here should be rare!
+/src/app.py                   @sonali-suryawanshi
+/src/backend/database.py      @sonali-suryawanshi
+/src/backend/routers/auth.py  @sonali-suryawanshi
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @sonali-suryawanshi
